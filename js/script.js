@@ -1,7 +1,3 @@
-// ==============================================
-// GTG PERFUMES - INTERACTIVE FEATURES
-// ==============================================
-
 // Wait for DOM to be fully loaded
 document.addEventListener("DOMContentLoaded", function () {
   initMobileMenu();
@@ -12,9 +8,9 @@ document.addEventListener("DOMContentLoaded", function () {
   initLazyLoading();
 });
 
-// ==============================================
+
 // 1. MOBILE MENU TOGGLE
-// ==============================================
+
 function initMobileMenu() {
   const hamburger = document.getElementById("hamburger");
   const navMenu = document.getElementById("navMenu");
@@ -47,9 +43,9 @@ function initMobileMenu() {
   }
 }
 
-// ==============================================
+
 // 2. PRODUCT GALLERY
-// ==============================================
+
 function initProductGallery() {
   const mainImage = document.getElementById("mainProductImage");
   const prevBtn = document.getElementById("prevImage");
@@ -143,9 +139,8 @@ function initProductGallery() {
   });
 }
 
-// ==============================================
+
 // 3. PRODUCT OPTIONS & ADD TO CART
-// ==============================================
 function initProductOptions() {
   const purchaseTypeRadios = document.querySelectorAll(
     'input[name="purchase-type"]'
@@ -243,9 +238,8 @@ function initProductOptions() {
   updateAddToCartLink();
 }
 
-// ==============================================
+
 // 4. ACCORDION
-// ==============================================
 function initAccordion() {
   const accordionHeaders = document.querySelectorAll(".accordion-header");
 
@@ -271,9 +265,8 @@ function initAccordion() {
   });
 }
 
-// ==============================================
+
 // 5. STATS COUNTER ANIMATION
-// ==============================================
 function initStatsCounter() {
   const statElements = document.querySelectorAll(".stat-percentage");
   let hasAnimated = false;
@@ -325,9 +318,8 @@ function initStatsCounter() {
   }
 }
 
-// ==============================================
 // 6. LAZY LOADING IMAGES (BONUS)
-// ==============================================
+
 function initLazyLoading() {
   const lazyImages = document.querySelectorAll("img[data-src]");
 
@@ -354,9 +346,9 @@ function initLazyLoading() {
   }
 }
 
-// ==============================================
+
 // 7. SMOOTH SCROLL FOR ANCHOR LINKS
-// ==============================================
+
 document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
   anchor.addEventListener("click", function (e) {
     const href = this.getAttribute("href");
@@ -381,9 +373,9 @@ document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
   });
 });
 
-// ==============================================
+
 // 8. NEWSLETTER FORM VALIDATION
-// ==============================================
+
 const newsletterForm = document.querySelector(".newsletter-form");
 if (newsletterForm) {
   newsletterForm.addEventListener("submit", function (e) {
@@ -411,9 +403,9 @@ function validateEmail(email) {
   return re.test(email);
 }
 
-// ==============================================
+
 // 9. ADD ACTIVE CLASS TO CURRENT NAV ITEM
-// ==============================================
+
 function setActiveNavItem() {
   const currentPath = window.location.pathname;
   const navLinks = document.querySelectorAll(".nav-list a");
@@ -427,9 +419,9 @@ function setActiveNavItem() {
 
 setActiveNavItem();
 
-// ==============================================
+
 // 10. SCROLL TO TOP BUTTON (Optional Enhancement)
-// ==============================================
+
 function createScrollToTop() {
   const scrollBtn = document.createElement("button");
   scrollBtn.innerHTML = "↑";
@@ -458,9 +450,9 @@ function createScrollToTop() {
 // Uncomment to enable scroll-to-top button
 // createScrollToTop();
 
-// ==============================================
+
 // 11. PERFORMANCE OPTIMIZATION
-// ==============================================
+
 
 // Debounce function for scroll/resize events
 function debounce(func, wait) {
@@ -483,12 +475,3 @@ const handleResize = debounce(() => {
 
 window.addEventListener("resize", handleResize);
 
-// ==============================================
-// 12. CONSOLE MESSAGE (OPTIONAL)
-// ==============================================
-console.log(
-  "%c GTG Perfumes ",
-  "background: #1a5f3f; color: white; padding: 8px 16px; font-size: 14px; font-weight: bold;"
-);
-console.log("Website powered by vanilla JavaScript");
-console.log("All interactive features loaded successfully ✓");

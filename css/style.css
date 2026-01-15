@@ -1,6 +1,4 @@
-/* ===================================
-   CSS Reset & Base Styles
-   =================================== */
+
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap");
 
 * {
@@ -10,8 +8,8 @@
 }
 
 :root {
-  --primary-green: linear-gradient(180deg, #032E15 0%, #016630 100%);
-  --dark-green: #032E15;
+  --primary-green: linear-gradient(180deg, #032e15 0%, #016630 100%);
+  --dark-green: #032e15;
   --light-green: #d4e8e0;
   --accent-green: #3d7f5f;
   --text-dark: #1a1a1a;
@@ -56,9 +54,9 @@ button {
   padding: 0 20px;
 }
 
-/* ===================================
-   Header Styles
-   =================================== */
+
+   /* Header Styles */
+   
 .header {
   background: transparent;
   padding: 20px 0;
@@ -79,11 +77,7 @@ button {
   font-size: 30px;
   font-weight: 900;
   letter-spacing: -1px;
-  background: linear-gradient(
-    180deg,
-    rgb(29, 125, 69),
-    rgb(110, 210, 157)
-  );
+  background: linear-gradient(180deg, rgb(29, 125, 69), rgb(110, 210, 157));
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -115,6 +109,15 @@ button {
 .dropdown-icon {
   font-size: 10px;
   margin-left: 4px;
+  display: inline-block;
+  width: 24.27px;
+  height: 24.27px;
+  margin-left: 6px;
+  background-image: url("../assets/icons/Chevron_Down.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  vertical-align: middle;
 }
 
 .header-actions {
@@ -174,9 +177,9 @@ button {
   transform: rotate(-45deg) translate(5px, -5px);
 }
 
-/* ===================================
-   Hero Section
-   =================================== */
+
+   /* Hero Section */
+   
 .hero {
   background: url("../assets/images/hero-perfume.png") bottom center / cover
     no-repeat;
@@ -208,7 +211,11 @@ button {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: linear-gradient(180deg, rgba(3, 46, 21, 0.6) 0%, rgba(1, 102, 48, 0.6) 100%);
+  background: linear-gradient(
+    180deg,
+    rgba(3, 46, 21, 0.6) 0%,
+    rgba(1, 102, 48, 0.6) 100%
+  );
   padding: 10px 20px;
   border-radius: 50px;
   font-size: 13px;
@@ -239,7 +246,11 @@ button {
 .stat-number {
   font-size: 56px;
   font-weight: 900;
-  background: linear-gradient(180deg, rgba(3, 46, 21, 0.6) 0%, rgba(1, 102, 48, 0.6) 100%);
+  background: linear-gradient(
+    180deg,
+    rgba(3, 46, 21, 0.6) 0%,
+    rgba(1, 102, 48, 0.6) 100%
+  );
   line-height: 1;
   margin-bottom: 8px;
   letter-spacing: -1px;
@@ -251,7 +262,11 @@ button {
 .stat-label {
   font-size: 14px;
   color: var(--text-gray);
-  background: linear-gradient(180deg, rgba(3, 46, 21, 0.6) 0%, rgba(1, 102, 48, 0.6) 100%);
+  background: linear-gradient(
+    180deg,
+    rgba(3, 46, 21, 0.6) 0%,
+    rgba(1, 102, 48, 0.6) 100%
+  );
   font-weight: 500;
   text-transform: lowercase;
   -webkit-background-clip: text;
@@ -260,7 +275,7 @@ button {
 }
 
 .hero-cta {
-  background:linear-gradient(180deg, #032E15 0%, #016630 100%);
+  background: linear-gradient(180deg, #032e15 0%, #016630 100%);
   color: var(--white);
   padding: 18px 48px;
   border-radius: 50px;
@@ -298,22 +313,11 @@ button {
   transform: translateY(120px);
 }
 
-/* Grass effect at bottom - removed as we're using real grass image */
-.hero::after {
-  content: "";
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  height: 40%;
-  background: transparent;
-  z-index: 1;
-  pointer-events: none;
-}
 
-/* ===================================
-   Product Section
-   =================================== */
+
+
+   /* Product Section */
+   
 .product-section {
   padding: 80px 0;
   background: var(--white);
@@ -329,7 +333,6 @@ button {
 /* Gallery */
 .main-image-container {
   position: relative;
-  /* background: var(--bg-light); */
   border-radius: 12px;
   padding: 40px;
   margin-bottom: 20px;
@@ -342,15 +345,14 @@ button {
 }
 
 .main-image img {
-  /* max-height: 320px; */
-  
+ 
+
   border-radius: 15.17px;
   width: 610px;
-height: 672px;
-opacity: 1;
-  /* angle: 0 deg;  */
+  height: 672px;
   opacity: 1;
-  object-fit: cover; 
+  opacity: 1;
+  object-fit: cover;
   transition: opacity 0.3s ease;
 }
 
@@ -358,21 +360,20 @@ opacity: 1;
   position: absolute;
   top: 95%;
   transform: translateY(-50%);
-  /* background: var(--white); */
+
   width: 40px;
   height: 40px;
-  /* border-radius: 50%; */
+  
   display: flex;
   align-items: center;
   justify-content: center;
-  /* box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); */
+  
   transition: all 0.3s ease;
   z-index: 10;
   cursor: pointer;
 }
 
 .gallery-arrow:hover {
-  /* background: var(--primary-green); */
   color: var(--white);
 }
 
@@ -391,10 +392,10 @@ opacity: 1;
 }
 
 .dot {
-  width: 8px;
-  height: 8px;
+  width: 8.09px;
+  height: 8.09px;
   border-radius: 50%;
-  background: var(--border-gray);
+  border: 1.01px solid #032e15;
   cursor: pointer;
   transition: all 0.3s ease;
 }
@@ -417,7 +418,7 @@ opacity: 1;
 }
 
 .thumbnail {
-  border-radius: 8px;
+  border-radius: 15px;
   cursor: pointer;
   border: 2px solid transparent;
   transition: all 0.3s ease;
@@ -444,7 +445,7 @@ opacity: 1;
 }
 
 .stars {
-  color:#00C950;
+  color: #00c950;
   letter-spacing: 2px;
 }
 .review-count {
@@ -468,8 +469,7 @@ opacity: 1;
 }
 
 .option-header {
-  background: linear-gradient(270deg, #032E15 0%, #008236 51.92%, #00C950 100%);
-;
+  background: linear-gradient(270deg, #032e15 0%, #008236 51.92%, #00c950 100%);
   color: var(--white);
   text-align: center;
   padding: 8px 0;
@@ -495,10 +495,9 @@ opacity: 1;
   position: relative;
 }
 
-.mainProductImage{
-    zoom: 150%;
+.mainProductImage {
+  zoom: 150%;
 }
-
 
 .radio-option:has(input:checked),
 .radio-option.selected {
@@ -600,7 +599,7 @@ opacity: 1;
 }
 
 .best-seller-badge {
-  background: linear-gradient(180deg, #032E15 0%, #016630 100%);
+  background: linear-gradient(180deg, #032e15 0%, #016630 100%);
   color: #fff;
   font-size: 9px;
   font-weight: 700;
@@ -612,7 +611,7 @@ opacity: 1;
   margin-bottom: -10px;
   position: relative;
   z-index: 2;
-  margin-left: 88px;
+  margin-left: 58px;
   text-transform: uppercase;
 }
 
@@ -621,15 +620,21 @@ opacity: 1;
   grid-template-columns: repeat(3, 1fr);
   gap: 10px;
   margin-bottom: 24px;
+  width: 404.5px;
+  height: 152.6px;
+  opacity: 1;
 }
 
 .fragrance-option {
-  position: relative;
+  position: relative; 
   border: 1px solid #eee;
   background: #f9f9f9;
   border-radius: 6px;
+  width: 127px;
+  height: 152px;
   padding: 10px;
   cursor: pointer;
+
   display: flex;
   flex-direction: column;
   transition: all 0.2s;
@@ -639,42 +644,29 @@ opacity: 1;
   background: #f0f0f0;
 }
 
-.fragrance-option input:checked ~ .fragrance-radio {
-  border-color: var(--primary-green);
-  border-width: 4px;
+
+.fragrance-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
 }
 
-.fragrance-option input:checked ~ .fragrance-label {
-  color: var(--primary-green);
-  font-weight: 600;
+.fragrance-header input[type="radio"] {
+  accent-color: #016630; 
 }
 
-.fragrance-option:has(input:checked) {
-  background: #fff;
-  border-color: var(--border-gray);
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-}
 
-.fragrance-option input {
-  display: none;
-}
-
-.fragrance-radio {
-  width: 14px;
-  height: 14px;
-  border: 1px solid #ccc;
-  border-radius: 50%;
-  margin-bottom: 4px;
-}
-
-.fragrance-label {
-  font-size: 12px;
+.fragrance-label { 
+  font-size: 13.2px;
+  display: inline-flex;
+  align-items: center;
+  font-weight: 300;
   color: var(--text-gray);
   margin-bottom: 4px;
 }
 
 .fragrance-option img {
-  margin-top: auto;
+  margin: auto;
   width: 100%;
   max-height: 80px;
   object-fit: contain;
@@ -686,6 +678,13 @@ opacity: 1;
   font-size: 15px;
   font-weight: 400;
   margin-bottom: 12px;
+  font-family: Inter;
+  font-weight: 300;
+  font-style: Light;
+  font-size: 13.2px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: justify;
 }
 
 .included-items {
@@ -703,7 +702,6 @@ opacity: 1;
   display: flex;
   flex-direction: column;
   align-items: center;
-  /* justify-content: space-between; */
   height: 100%;
 }
 
@@ -747,14 +745,14 @@ opacity: 1;
   gap: 10px;
 }
 
-.benefits-list li svg {
-  color: var(--primary-green);
-  min-width: 16px;
+.benefit-icon {
+  width: 16px;
+  height: 16px;
   margin-top: 2px;
 }
 
 .add-to-cart-btn {
-  background: linear-gradient(180deg, #032E15 0%, #016630 100%) ;
+  background: linear-gradient(180deg, #032e15 0%, #016630 100%);
   color: #fff;
   text-align: center;
   padding: 16px;
@@ -771,16 +769,18 @@ opacity: 1;
   box-shadow: 0 4px 15px rgba(26, 95, 63, 0.3);
 }
 
-/* ===================================
-   Collection Section
-   =================================== */
+
+   /* Collection Section */
+   
 .collection-section {
   padding: 80px 0;
+
   background: var(--bg-light);
 }
 
-.collection-content h2{
+.collection-content h2 {
   margin-bottom: 30px;
+  color: #032e15;
 }
 
 .collection-wrapper {
@@ -811,7 +811,7 @@ opacity: 1;
   padding: 16px 20px;
   font-size: 16px;
   font-weight: 600;
-  color: var(--text-dark);
+  color: #032e15;
   text-align: left;
 }
 
@@ -833,9 +833,15 @@ opacity: 1;
 }
 
 .accordion-content p {
-  font-size: 14px;
   color: var(--text-gray);
-  line-height: 1.6;
+  line-height: 20.23px;
+
+  font-weight: 300;
+  font-style: Light;
+  font-size: 16px;
+
+  line-height: 20.23px;
+  letter-spacing: 0px;
 }
 
 .collection-image {
@@ -845,9 +851,9 @@ opacity: 1;
   overflow: hidden;
 }
 
-/* ===================================
-   Stats Section
-   =================================== */
+
+   /* Stats Section */
+  
 .stats-section {
   background: var(--primary-green);
   padding: 60px 0;
@@ -874,9 +880,9 @@ opacity: 1;
   line-height: 1.5;
 }
 
-/* ===================================
-   Comparison Table
-   =================================== */
+
+   /* Comparison Table */
+   
 .comparison-section {
   padding: 80px 0;
 }
@@ -904,19 +910,18 @@ opacity: 1;
 
 .comparison-table th {
   padding: 20px;
-  /* background: var(--bg-light); */
   font-weight: 600;
   border-bottom: 2px solid var(--border-gray);
 }
 
 .comparison-table th img {
-width: 88px;
-height: 87px;
-opacity: 1;
-top: 228px;
-left: 353px;
-border-radius: 15px;
-margin: 0 auto 8px;
+  width: 88px;
+  height: 87px;
+  opacity: 1;
+  top: 228px;
+  left: 353px;
+  border-radius: 15px;
+  margin: 0 auto 8px;
 }
 
 .comparison-table td {
@@ -929,22 +934,37 @@ margin: 0 auto 8px;
 .comparison-table td:first-child {
   text-align: left;
   font-weight: 500;
-  
 }
 
 .comparison-table td:nth-child(2) {
-  background: #F0FDF4;
+  background: #f0fdf4;
   font-weight: 600;
-  border-radius:0px 0px 15.17px 15.17px ;
+  border-radius: 0px 0px 15.17px 15.17px;
   border-bottom: 1.01px dashed;
 }
 
 .comparison-table th:nth-child(2) {
-  background: #F0FDF4;
+  background: #f0fdf4;
   border-radius: 15.17px 15.17px 0px 0px;
   border-bottom: 1.01px dashed;
+}
 
-  
+.check-icon,
+.cross-icon {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.check-icon {
+  background-color: var(--primary-green);
+  color: #fff;
+  border: 1px solid #322d2d;
 }
 
 .check-icon {
@@ -960,8 +980,8 @@ margin: 0 auto 8px;
 }
 
 .cross-icon {
-  color: #ccc;
-  font-size: 18px;
+  color: #322d2d;
+  border: 1px solid #322d2d;
 }
 
 .cta-button {
@@ -979,9 +999,9 @@ margin: 0 auto 8px;
   background: var(--dark-green);
 }
 
-/* ===================================
-   Footer
-   =================================== */
+
+   /* Footer */
+  
 .footer {
   background: var(--dark-green);
   color: var(--white);
@@ -1054,6 +1074,9 @@ margin: 0 auto 8px;
 .newsletter-form {
   display: flex;
   gap: 8px;
+  width: 505px;
+  height: 40px;
+  opacity: 1;
   margin-bottom: 16px;
 }
 
@@ -1061,6 +1084,8 @@ margin: 0 auto 8px;
   flex: 1;
   padding: 14px 16px;
   border-radius: 4px;
+  width: 505px;
+  height: 48px;
   border: 1px solid white;
   background: var(--dark-green);
   color: var(--white);
@@ -1073,9 +1098,10 @@ margin: 0 auto 8px;
 }
 
 .newsletter-form button {
-  background: #653B09;
+  background: #653b09;
   color: var(--white);
   padding: 14px 24px;
+  height: 48px;
   font-weight: 600;
   font-size: 14px;
   transition: all 0.3s ease;
@@ -1093,6 +1119,7 @@ margin: 0 auto 8px;
 }
 
 .newsletter-disclaimer a {
+  margin-top: 10px;
   text-decoration: underline;
   opacity: 0.9;
 }
@@ -1101,9 +1128,9 @@ margin: 0 auto 8px;
   opacity: 1;
 }
 
-/* ===================================
-   Responsive Design
-   =================================== */
+
+   /* Responsive Design
+  
 @media (max-width: 1024px) {
   .hero-title {
     font-size: 56px;
@@ -1197,5 +1224,841 @@ margin: 0 auto 8px;
   }
   .footer-content {
     grid-template-columns: 1fr;
+  }
+} */
+
+/* ==========================================
+   RESPONSIVE MEDIA QUERIES
+   Add these to the end of your style.css file
+   ========================================== */
+
+/* ==========================================
+   LARGE SCREENS (1400px and above)
+   ========================================== */
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1320px;
+  }
+  
+  .hero-title {
+    font-size: 64px;
+  }
+  
+  .product-wrapper,
+  .collection-wrapper {
+    gap: 80px;
+  }
+}
+
+/* ==========================================
+   DESKTOP (1200px to 1399px)
+   ========================================== */
+@media (min-width: 1200px) and (max-width: 1399px) {
+  .container {
+    max-width: 1140px;
+  }
+  
+  .hero-content {
+    gap: 60px;
+  }
+  
+  .hero-image img {
+    max-width: 320px;
+  }
+}
+
+/* ==========================================
+   LAPTOP/TABLET LANDSCAPE (1024px to 1199px)
+   ========================================== */
+@media (max-width: 1199px) {
+  .container {
+    max-width: 960px;
+  }
+  
+  .hero-title {
+    font-size: 52px;
+  }
+  
+  .hero-content {
+    gap: 50px;
+  }
+  
+  .product-wrapper,
+  .collection-wrapper {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .main-image-container {
+    max-width: 100%;
+    max-height: 600px;
+    object-fit: cover;
+  }
+  
+  .main-image img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    
+  }
+  
+  .collection-image {
+    width: 100%;
+    height: auto;
+  }
+  
+  .footer-content {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+  
+  .newsletter-form {
+    width: 100%;
+  }
+}
+
+/* ==========================================
+   TABLET (768px to 1023px)
+   ========================================== */
+@media (max-width: 1023px) {
+  .container {
+    max-width: 720px;
+    padding: 0 24px;
+  }
+  
+  /* Header */
+  .header {
+    position: sticky;
+    background: rgba(255, 255, 255, 0.98);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  }
+  
+  .nav-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: var(--white);
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    z-index: 999;
+  }
+  
+  .nav-menu.active {
+    display: block;
+  }
+  
+  .nav-list {
+    flex-direction: column;
+    gap: 16px;
+    align-items: flex-start;
+  }
+  
+  .hamburger {
+    display: flex;
+  }
+  
+  /* Hero */
+  .hero {
+    padding-top: 120px;
+    min-height: auto;
+  }
+  
+  .hero-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    align-items: center;
+  }
+  
+  .hero-text {
+    padding-bottom: 0;
+    text-align: center;
+  }
+  
+  .hero-badge {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .hero-title {
+    font-size: 48px;
+  }
+  
+  .hero-stats {
+    justify-content: center;
+    gap: 40px;
+  }
+  
+  .stat-number {
+    font-size: 48px;
+  }
+  
+  .hero-image {
+    order: -1;
+    height: 400px;
+  }
+  
+  .hero-image img {
+    transform: translateY(80px);
+    max-width: 300px;
+  }
+  
+  /* Product Section */
+  .product-section {
+    padding: 60px 0;
+  }
+  
+  .main-image img {
+    width: 100%;
+    height: auto;
+    max-width: 450px;
+  }
+  
+  .gallery-arrow {
+    width: 36px;
+    height: 36px;
+  }
+  
+  .arrow-left {
+    left: 30px;
+  }
+  
+  .arrow-right {
+    right: 30px;
+  }
+  
+  .fragrance-options {
+    width: 100%;
+    height: auto;
+  }
+  
+  .fragrance-option {
+    width: 100%;
+    height: auto;
+    min-height: 140px;
+  }
+  
+  .included-items {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  
+  /* Collection */
+  .collection-section {
+    padding: 60px 0;
+  }
+  
+  .collection-wrapper {
+    grid-template-columns: 1fr;
+  }
+  
+  .collection-image {
+    order: -1;
+  }
+  
+  /* Stats */
+  .stats-section {
+    padding: 50px 0;
+  }
+  
+  .stats-wrapper {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+  
+  /* Comparison Table */
+  .comparison-section {
+    padding: 60px 0;
+  }
+  
+  .table-wrapper {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  .comparison-table {
+    min-width: 600px;
+  }
+  
+  /* Footer */
+  .footer {
+    padding: 50px 0 30px;
+  }
+  
+  .footer-content {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+}
+
+/* ==========================================
+   MOBILE LANDSCAPE (640px to 767px)
+   ========================================== */
+@media (max-width: 767px) {
+  .container {
+    max-width: 100%;
+    padding: 0 20px;
+  }
+  
+  /* Header */
+  .logo a {
+    font-size: 24px;
+  }
+  
+  .header-actions {
+    gap: 12px;
+  }
+  
+  .cta-btn {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+  
+  /* Hero */
+  .hero {
+    padding-top: 100px;
+  }
+  
+  .hero-title {
+    font-size: 40px;
+    margin-bottom: 32px;
+  }
+  
+  .hero-badge {
+    font-size: 12px;
+    padding: 8px 16px;
+    margin-bottom: 24px;
+  }
+  
+  .hero-stats {
+    flex-direction: row;
+    gap: 30px;
+    margin-bottom: 32px;
+  }
+  
+  .stat-number {
+    font-size: 40px;
+    
+  }
+  
+  .stat-label {
+    font-size: 13px;
+  }
+  
+  .hero-cta {
+    padding: 16px 40px;
+    font-size: 15px;
+  }
+  
+  .hero-image {
+    height: 350px;
+  }
+  
+  .hero-image img {
+    transform: translateY(60px);
+    max-width: 250px;
+  }
+  
+  /* Product Section */
+  .product-section {
+    padding: 50px 0;
+  }
+  
+  .product-title {
+    font-size: 28px;
+  }
+  
+  .main-image-container {
+    padding: 20px;
+    margin-bottom: 16px;
+    max-height: 500px;
+  }
+  
+  .main-image img {
+    max-width: 100%;
+    height: auto;
+  }
+  
+  .gallery-arrow {
+    top: 80%;
+  }
+  
+  .arrow-left {
+    left: 40px;
+  }
+  
+  .arrow-right {
+    right: 40px;
+  }
+  
+  .thumbnail-gallery {
+    gap: 8px;
+  }
+  
+  .thumbnail-row {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+  }
+  
+  .product-options {
+    padding: 20px;
+  }
+  
+  .option-header {
+    margin: -21px -21px 16px -21px;
+    font-size: 13px;
+  }
+  
+  .radio-option {
+    padding: 14px 12px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  
+  .radio-label {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+  
+  .option-name {
+    font-size: 15px;
+  }
+  
+  .option-price strong {
+    font-size: 16px;
+  }
+  
+  .fragrance-options {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+    width: 100%;
+  }
+  
+  .fragrance-option {
+    width: 100%;
+    padding: 8px;
+  }
+  
+  .best-seller-badge {
+    font-size: 8px;
+    margin-left: 0;
+  }
+  
+  .fragrance-label {
+    font-size: 12px;
+  }
+  
+  .included-items {
+    gap: 12px;
+  }
+  
+  .included-box {
+    padding: 10px;
+  }
+  
+  .box-header {
+    font-size: 11px;
+  }
+  
+  .benefits-list {
+    font-size: 12px;
+  }
+  
+  .benefits-list li {
+    margin-bottom: 8px;
+    gap: 8px;
+  }
+  
+  .add-to-cart-btn {
+    padding: 14px;
+    font-size: 15px;
+    margin-top: 20px;
+  }
+  
+  /* Collection Section */
+  .collection-section {
+    padding: 50px 0;
+  }
+  
+  .collection-content h2 {
+    font-size: 28px;
+    margin-bottom: 24px;
+  }
+  
+  .accordion {
+    gap: 10px;
+  }
+  
+  .accordion-header {
+    padding: 14px 16px;
+    font-size: 15px;
+  }
+  
+  .accordion-item.active .accordion-content {
+    max-height: 200px;
+  }
+  
+  .accordion-content p {
+    font-size: 14px;
+  }
+  
+  .collection-image {
+    border-radius: 12px;
+    width: 100%;
+    height: auto;
+  }
+  
+  /* Stats Section */
+  .stats-section {
+    padding: 40px 0;
+  }
+  
+  .stats-wrapper {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  
+  .stat-percentage {
+    font-size: 40px;
+  }
+  
+  .stat-description {
+    font-size: 13px;
+  }
+  
+  /* Comparison Section */
+  .comparison-section {
+    padding: 50px 0;
+  }
+  
+  .comparison-section .section-title {
+    font-size: 28px;
+    margin-bottom: 30px;
+  }
+  
+  .comparison-table th,
+  .comparison-table td {
+    padding: 12px 8px;
+    font-size: 13px;
+  }
+  
+  .comparison-table th img {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .cta-button {
+    padding: 14px 32px;
+    font-size: 15px;
+  }
+  
+  /* Footer */
+  .footer {
+    padding: 40px 0 24px;
+  }
+  
+  .footer-logo {
+    font-size: 28px;
+    margin-bottom: 30px;
+  }
+  
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  
+  .footer-column h4 {
+    font-size: 14px;
+    margin-bottom: 16px;
+  }
+  
+  .footer-nav {
+    gap: 12px;
+  }
+  
+  .footer-nav a,
+  .social-links a {
+    font-size: 14px;
+  }
+  
+  .social-links {
+    gap: 12px;
+  }
+  
+  .newsletter-form {
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    gap: 12px;
+  }
+  
+  .newsletter-form input,
+  .newsletter-form button {
+    width: 100%;
+    height: 44px;
+  }
+  
+  .newsletter-disclaimer {
+    font-size: 11px;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE (480px to 639px)
+   ========================================== */
+@media (max-width: 639px) {
+  .container {
+    padding: 0 16px;
+  }
+  
+  .hero-title {
+    font-size: 36px;
+  }
+
+  
+  .hero-stats {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  
+  .stat-item {
+    flex: 1 1 calc(50% - 10px);
+    min-width: 120px;
+  }
+  
+  .fragrance-options {
+    grid-template-columns: 1fr;
+  }
+  
+  .fragrance-option {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    height: auto;
+    padding: 12px;
+  }
+  
+  .fragrance-option img {
+    max-height: 100px;
+  }
+  
+  .stats-wrapper {
+    gap: 20px;
+  }
+}
+
+/* ==========================================
+   EXTRA SMALL MOBILE (375px to 479px)
+   ========================================== */
+@media (max-width: 479px) {
+  .hero-title {
+    font-size: 32px;
+    letter-spacing: -0.5px;
+  }
+  
+  .hero-stats {
+    gap: 16px;
+  }
+  
+  .stat-number {
+    font-size: 36px;
+  }
+  
+
+  .stat-label {
+    font-size: 12px;
+  }
+  
+  .product-title {
+    font-size: 24px;
+  }
+  
+  .thumbnail-row {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+  }
+  
+  .comparison-table th,
+  .comparison-table td {
+    padding: 10px 6px;
+    font-size: 12px;
+  }
+  
+  .comparison-table th img {
+    width: 50px;
+    height: 50px;
+  }
+}
+
+/* ==========================================
+   TINY MOBILE (320px to 374px)
+   ========================================== */
+@media (max-width: 374px) {
+  .container {
+    padding: 0 12px;
+  }
+  
+  .logo a {
+    font-size: 20px;
+  }
+  
+  .cta-btn {
+    padding: 8px 16px;
+    font-size: 13px;
+  }
+  
+  .hero-title {
+    font-size: 28px;
+  }
+  
+  .hero-badge {
+    font-size: 11px;
+    padding: 6px 12px;
+  }
+  
+  .stat-number  {
+    font-size: 32px;
+  }
+  
+  .stat-label {
+    font-size: 11px;
+  }
+  
+  .hero-cta {
+    padding: 14px 32px;
+    font-size: 14px;
+  }
+  
+  .product-title {
+    font-size: 22px;
+  }
+  
+  .radio-option {
+    padding: 12px 10px;
+  }
+  
+  .option-name {
+    font-size: 14px;
+  }
+  
+  .option-price strong {
+    font-size: 15px;
+  }
+  
+  .thumbnail-row {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ==========================================
+   LANDSCAPE ORIENTATION
+   ========================================== */
+@media (max-height: 500px) and (orientation: landscape) {
+  .hero {
+    min-height: auto;
+    padding-top: 80px;
+    padding-bottom: 40px;
+  }
+  
+  .hero-content {
+    gap: 30px;
+  }
+  
+  .hero-text {
+    padding-bottom: 0;
+  }
+  
+  .hero-title {
+    font-size: 36px;
+    margin-bottom: 20px;
+  }
+  
+  .hero-stats {
+    margin-bottom: 20px;
+  }
+  
+  .hero-image {
+    height: 300px;
+  }
+  
+  .hero-image img {
+    transform: translateY(40px);
+    max-width: 200px;
+  }
+}
+
+/* ==========================================
+   PRINT STYLES
+   ========================================== */
+@media print {
+  .header,
+  .hamburger,
+  .search-btn,
+  .cta-btn,
+  .hero-cta,
+  .add-to-cart-btn,
+  .cta-button,
+  .newsletter-form,
+  .social-links {
+    display: none;
+  }
+  
+  body {
+    font-size: 12pt;
+    line-height: 1.5;
+  }
+  
+  .container {
+    max-width: 100%;
+  }
+  
+  .product-wrapper,
+  .collection-wrapper {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================
+   HIGH DPI SCREENS (RETINA)
+   ========================================== */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  /* Optimize images for retina displays */
+  img {
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+  }
+}
+
+/* ==========================================
+   DARK MODE SUPPORT (OPTIONAL)
+   ========================================== */
+@media (prefers-color-scheme: dark) {
+  /* Uncomment and customize if you want dark mode support
+  :root {
+    --text-dark: #f5f5f5;
+    --text-gray: #b0b0b0;
+    --bg-light: #1a1a1a;
+    --white: #0a0a0a;
+    --border-gray: #333;
+  }
+  */
+}
+
+/* ==========================================
+   REDUCED MOTION
+   ========================================== */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }

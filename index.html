@@ -25,7 +25,7 @@
             <ul class="nav-list">
               <li><a href="#home">Home</a></li>
               <li class="dropdown">
-                <a href="#shop">Shop <span class="dropdown-icon">▼</span></a>
+                <a href="#shop">Shop <span class="dropdown-icon"></span></a>
               </li>
               <li><a href="#fragrances">Fragrances</a></li>
               <li><a href="#about">About Us</a></li>
@@ -70,7 +70,7 @@
         <div class="hero-content">
           <div class="hero-text">
             <div class="hero-badge">
-              <img src="./assets/icons/Vector.png" alt="">
+              <img src="./assets/icons/Vector.png" alt="" />
               Awarded the best perfume in the world
             </div>
             <h1 class="hero-title">Live your best life.</h1>
@@ -83,7 +83,7 @@
                 <div class="stat-number">9</div>
                 <div class="stat-label">Ingredients</div>
               </div>
-              <div class="stat-item">
+              <div class="stat-item" id="happycustomer">
                 <div class="stat-number">20K+</div>
                 <div class="stat-label">Happy customers</div>
               </div>
@@ -102,28 +102,28 @@
           <div class="product-gallery">
             <div class="main-image-container">
               <button class="gallery-arrow arrow-left" id="prevImage">
-                <img src="./assets/icons/arrow-left.png" alt="">
+                <img src="./assets/icons/arrow-left.png" alt="" />
               </button>
-                <div class="main-image">
+              <div class="main-image">
                 <img
                   id="mainProductImage"
                   src="assets/images/product-main.png"
                   alt="GTG Perfume"
                 />
-                </div>
+              </div>
               <button class="gallery-arrow">
                 <div class="gallery-dots" id="galleryDots">
-              <span class="dot active" data-index="0"></span>
-              <span class="dot" data-index="1"></span>
-              <span class="dot" data-index="2"></span>
-              <span class="dot" data-index="3"></span>
-              </div>
-            </button>
+                  <span class="dot active" data-index="0"></span>
+                  <span class="dot" data-index="1"></span>
+                  <span class="dot" data-index="2"></span>
+                  <span class="dot" data-index="3"></span>
+                </div>
+              </button>
               <button class="gallery-arrow arrow-right" id="nextImage">
-                <img src="./assets/icons/Slider Buttons.png" alt="" srcset="">
+                <img src="./assets/icons/Slider Buttons.png" alt="" srcset="" />
               </button>
             </div>
-            
+
             <div class="thumbnail-gallery">
               <div class="thumbnail-row">
                 <img
@@ -188,7 +188,9 @@
               <span class="review-count">(1,882 reviews)</span>
             </div>
             <p class="product-description">
-              Experience the timeless allure backed by modern artistry, captured in every bottle of our fragrance. Crafted for those who seek to elevate their essence with purpose and sophistication.
+              Experience the timeless allure backed by modern artistry, captured
+              in every bottle of our fragrance. Crafted for those who seek to
+              elevate their essence with purpose and sophistication.
             </p>
 
             <div class="product-options">
@@ -221,37 +223,41 @@
                     <div class="best-seller-badge">BEST SELLER</div>
                     <div class="fragrance-options">
                       <label class="fragrance-option">
-                        <input
-                          type="radio"
-                          name="single-fragrance"
-                          value="original"
-                          checked
-                        />
-                        <span class="fragrance-radio"></span>
-                        <span class="fragrance-label">Original</span>
+                        <div class="fragrance-header">
+                          <input
+                            type="radio"
+                            name="single-fragrance"
+                            value="original"
+                            checked
+                          />
+                          <span class="fragrance-label">Original</span>
+                        </div>
                         <img
                           src="assets/images/perfume-original.png"
                           alt="Original"
                         />
                       </label>
                       <label class="fragrance-option">
-                        <input
-                          type="radio"
-                          name="single-fragrance"
-                          value="lily"
-                        />
-                        <span class="fragrance-radio"></span>
-                        <span class="fragrance-label">Lily</span>
+                        <div class="fragrance-header">
+                          <input
+                            type="radio"
+                            name="single-fragrance"
+                            value="lily"
+                          />
+
+                          <span class="fragrance-label">Lily</span>
+                        </div>
                         <img src="assets/images/perfume-lily.svg" alt="Lily" />
                       </label>
                       <label class="fragrance-option">
-                        <input
-                          type="radio"
-                          name="single-fragrance"
-                          value="rose"
-                        />
-                        <span class="fragrance-radio"></span>
-                        <span class="fragrance-label">Rose</span>
+                        <div class="fragrance-header">
+                          <input
+                            type="radio"
+                            name="single-fragrance"
+                            value="rose"
+                          />
+                          <span class="fragrance-label">Rose</span>
+                        </div>
                         <img src="assets/images/perfume-rose.png" alt="Rose" />
                       </label>
                     </div>
@@ -291,89 +297,25 @@
 
                   <ul class="benefits-list">
                     <li>
-                      <svg width="16" height="16" viewBox="0 0 16 16">
-                        <circle
-                          cx="8"
-                          cy="8"
-                          r="7"
-                          stroke="currentColor"
-                          fill="none"
-                        />
-                        <path
-                          d="M5 8L7 10L11 6"
-                          stroke="currentColor"
-                          fill="none"
-                        />
-                      </svg>
+                     <img src="./assets/icons/check.svg" alt=""  class="benefit-icon">
                       1 Bottle Shipped Monthly
                     </li>
                     <li>
-                      <svg width="16" height="16" viewBox="0 0 16 16">
-                        <circle
-                          cx="8"
-                          cy="8"
-                          r="7"
-                          stroke="currentColor"
-                          fill="none"
-                        />
-                        <path
-                          d="M5 8L7 10L11 6"
-                          stroke="currentColor"
-                          fill="none"
-                        />
-                      </svg>
+                      <img src="./assets/icons/check.svg" alt=""  class="benefit-icon">
                       <strong>Free</strong> Sampler For Original, Lily And Rose
                       Fragrances
                     </li>
                     <li>
-                      <svg width="16" height="16" viewBox="0 0 16 16">
-                        <circle
-                          cx="8"
-                          cy="8"
-                          r="7"
-                          stroke="currentColor"
-                          fill="none"
-                        />
-                        <path
-                          d="M5 8L7 10L11 6"
-                          stroke="currentColor"
-                          fill="none"
-                        />
-                      </svg>
+                      <img src="./assets/icons/check.svg" alt=""  class="benefit-icon">
                       <strong>50% OFF</strong> Shipping
                     </li>
                     <li>
-                      <svg width="16" height="16" viewBox="0 0 16 16">
-                        <circle
-                          cx="8"
-                          cy="8"
-                          r="7"
-                          stroke="currentColor"
-                          fill="none"
-                        />
-                        <path
-                          d="M5 8L7 10L11 6"
-                          stroke="currentColor"
-                          fill="none"
-                        />
+                      <img src="./assets/icons/check.svg" alt=""  class="benefit-icon">
                       </svg>
                       Pause Or Cancel Anytime After 3 Months Minimum
                     </li>
                     <li>
-                      <svg width="16" height="16" viewBox="0 0 16 16">
-                        <circle
-                          cx="8"
-                          cy="8"
-                          r="7"
-                          stroke="currentColor"
-                          fill="none"
-                        />
-                        <path
-                          d="M5 8L7 10L11 6"
-                          stroke="currentColor"
-                          fill="none"
-                        />
-                      </svg>
+                    <img src="./assets/icons/check.svg" alt=""  class="benefit-icon">
                       28 Day Money Back Guarantee*
                     </li>
                   </ul>
@@ -405,38 +347,48 @@
                     <div class="best-seller-badge">BEST SELLER</div>
                     <div class="fragrance-options">
                       <label class="fragrance-option">
-                        <input
-                          type="radio"
-                          name="double-fragrance-1"
-                          value="original"
-                          checked
-                        />
-                        <span class="fragrance-radio"></span>
-                        <span class="fragrance-label">Original</span>
+                        <div class="fragrance-header">
+                          <input
+                            type="radio"
+                            name="double-fragrance-1"
+                            value="original"
+                            checked
+                          />
+
+                          <span class="fragrance-label">Original</span>
+                        </div>
                         <img
                           src="assets/images/perfume-original.png"
                           alt="Original"
                         />
                       </label>
                       <label class="fragrance-option">
-                        <input
-                          type="radio"
-                          name="double-fragrance-1"
-                          value="lily"
-                        />
-                        <span class="fragrance-radio"></span>
-                        <span class="fragrance-label">Lily</span>
+                        <div class="fragrance-header">
+                          <input
+                            type="radio"
+                            name="double-fragrance-1"
+                            value="lily"
+                          />
+
+                          <span class="fragrance-label">Lily</span>
+                        </div>
                         <img src="assets/images/perfume-lily.svg" alt="Lily" />
                       </label>
                       <label class="fragrance-option">
-                        <input
-                          type="radio"
-                          name="double-fragrance-1"
-                          value="rose"
-                        />
-                        <span class="fragrance-radio"></span>
-                        <span class="fragrance-label">Rose</span>
-                        <img src="assets/images/perfume-rose.png" alt="Rose" />
+                        <div class="fragrance-header">
+                          <input
+                            type="radio"
+                            name="double-fragrance-1"
+                            value="rose"
+                          />
+
+                          <span class="fragrance-label">Rose</span>
+                          </div>
+                          <img
+                            src="assets/images/perfume-rose.png"
+                            alt="Rose"
+                          />
+                        
                       </label>
                     </div>
                   </div>
@@ -446,37 +398,41 @@
                     <div class="best-seller-badge">BEST SELLER</div>
                     <div class="fragrance-options">
                       <label class="fragrance-option">
-                        <input
-                          type="radio"
-                          name="double-fragrance-2"
-                          value="original"
-                          checked
-                        />
-                        <span class="fragrance-radio"></span>
-                        <span class="fragrance-label">Original</span>
+                        <div class="fragrance-header">
+                          <input
+                            type="radio"
+                            name="double-fragrance-2"
+                            value="original"
+                            checked
+                          />
+                          <span class="fragrance-label">Original</span>
+                        </div>
                         <img
                           src="assets/images/perfume-original.png"
                           alt="Original"
                         />
                       </label>
                       <label class="fragrance-option">
-                        <input
-                          type="radio"
-                          name="double-fragrance-2"
-                          value="lily"
-                        />
-                        <span class="fragrance-radio"></span>
-                        <span class="fragrance-label">Lily</span>
+                        <div class="fragrance-header">
+                          <input
+                            type="radio"
+                            name="double-fragrance-2"
+                            value="lily"
+                          />
+                          <span class="fragrance-radio"></span>
+                          <span class="fragrance-label">Lily</span>
+                        </div>
                         <img src="assets/images/perfume-lily.svg" alt="Lily" />
                       </label>
                       <label class="fragrance-option">
-                        <input
-                          type="radio"
-                          name="double-fragrance-2"
-                          value="rose"
-                        />
-                        <span class="fragrance-radio"></span>
-                        <span class="fragrance-label">Rose</span>
+                        <div class="fragrance-header">
+                          <input
+                            type="radio"
+                            name="double-fragrance-2"
+                            value="rose"
+                          />
+                          <span class="fragrance-label">Rose</span>
+                        </div>
                         <img src="assets/images/perfume-rose.png" alt="Rose" />
                       </label>
                     </div>
@@ -516,89 +472,25 @@
 
                   <ul class="benefits-list">
                     <li>
-                      <svg width="16" height="16" viewBox="0 0 16 16">
-                        <circle
-                          cx="8"
-                          cy="8"
-                          r="7"
-                          stroke="currentColor"
-                          fill="none"
-                        />
-                        <path
-                          d="M5 8L7 10L11 6"
-                          stroke="currentColor"
-                          fill="none"
-                        />
-                      </svg>
+                      <img src="./assets/icons/check.svg" alt=""  class="benefit-icon">
                       1 Bottle Shipped Monthly
                     </li>
                     <li>
-                      <svg width="16" height="16" viewBox="0 0 16 16">
-                        <circle
-                          cx="8"
-                          cy="8"
-                          r="7"
-                          stroke="currentColor"
-                          fill="none"
-                        />
-                        <path
-                          d="M5 8L7 10L11 6"
-                          stroke="currentColor"
-                          fill="none"
-                        />
+                      <img src="./assets/icons/check.svg" alt=""  class="benefit-icon">
                       </svg>
                       <strong>Free</strong> Sampler For Original, Lily And Rose
                       Fragrances
                     </li>
                     <li>
-                      <svg width="16" height="16" viewBox="0 0 16 16">
-                        <circle
-                          cx="8"
-                          cy="8"
-                          r="7"
-                          stroke="currentColor"
-                          fill="none"
-                        />
-                        <path
-                          d="M5 8L7 10L11 6"
-                          stroke="currentColor"
-                          fill="none"
-                        />
-                      </svg>
+                     <img src="./assets/icons/check.svg" alt=""  class="benefit-icon">
                       <strong>50% OFF</strong> Shipping
                     </li>
                     <li>
-                      <svg width="16" height="16" viewBox="0 0 16 16">
-                        <circle
-                          cx="8"
-                          cy="8"
-                          r="7"
-                          stroke="currentColor"
-                          fill="none"
-                        />
-                        <path
-                          d="M5 8L7 10L11 6"
-                          stroke="currentColor"
-                          fill="none"
-                        />
-                      </svg>
+                     <img src="./assets/icons/check.svg" alt=""  class="benefit-icon">
                       Pause Or Cancel Anytime After 3 Months Minimum
                     </li>
                     <li>
-                      <svg width="16" height="16" viewBox="0 0 16 16">
-                        <circle
-                          cx="8"
-                          cy="8"
-                          r="7"
-                          stroke="currentColor"
-                          fill="none"
-                        />
-                         <path
-                          d="M5 8L7 10L11 6"
-                          stroke="currentColor"
-                          fill="none"
-                        />
-                      </svg>
+                      <img src="./assets/icons/check.svg" alt=""  class="benefit-icon">
                       28 Day Money Back Guarantee*
                     </li>
                   </ul>
@@ -748,7 +640,7 @@
                 <td><span class="">1x</span></td>
                 <td><span class="">10x</span></td>
               </tr>
-               <tr>
+              <tr>
                 <td class="feature-name">Longevity</td>
                 <td><span class="check-icon">✓</span></td>
                 <td><span class="cross-icon">✕</span></td>
