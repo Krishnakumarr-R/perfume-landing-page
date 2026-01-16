@@ -952,7 +952,6 @@ margin-bottom: 50px;
 .comparison-table td:nth-child(2) {
   background: #f0fdf4;
   font-weight: 600;
-  border-radius: 0px 0px 15.17px 15.17px;
   border-bottom: 1.01px dashed;
 }
 
@@ -960,6 +959,12 @@ margin-bottom: 50px;
   background: #f0fdf4;
   border-radius: 15.17px 15.17px 0px 0px;
   border-bottom: 1.01px dashed;
+}
+
+
+.comparison-table tr:last-child td:nth-child(2) {
+  border-bottom-left-radius: 15.17px;
+  border-bottom-right-radius: 15.17px;
 }
 
 .check-icon,
