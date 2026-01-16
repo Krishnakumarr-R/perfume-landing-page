@@ -103,7 +103,7 @@ button {
 }
 
 .nav-list li a:hover {
-  color: var(--primary-green);
+  color: green;
 }
 
 .dropdown-icon {
@@ -146,8 +146,9 @@ button {
 }
 
 .cta-btn:hover {
-  background: var(--dark-green);
-  transform: translateY(-1px);
+  background: var(--primary-green);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(26, 95, 63, 0.25);
 }
 
 .hamburger {
@@ -887,6 +888,18 @@ button {
   padding: 80px 0;
 }
 
+.comparison-section .dash{
+font-family: Oxanium;
+font-weight: 300;
+font-style: Light;
+font-size: 40px;
+line-height: 100%;
+letter-spacing: 0px;
+text-align: center;
+margin-bottom: 50px;
+
+}
+
 .comparison-section .section-title {
   text-align: center;
   margin-bottom: 50px;
@@ -996,7 +1009,9 @@ button {
 }
 
 .cta-button:hover {
-  background: var(--dark-green);
+  background: var(--primary-green);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(26, 95, 63, 0.25);
 }
 
 
@@ -1129,103 +1144,6 @@ button {
 }
 
 
-   /* Responsive Design
-  
-@media (max-width: 1024px) {
-  .hero-title {
-    font-size: 56px;
-  }
-  .product-wrapper,
-  .collection-wrapper {
-    grid-template-columns: 1fr;
-    gap: 40px;
-  }
-  .stats-wrapper {
-    grid-template-columns: repeat(2, 1fr);
-  }
-  .footer-content {
-    grid-template-columns: 1fr 1fr;
-  }
-}
-
-@media (max-width: 768px) {
-  .header {
-    position: sticky;
-    background: rgba(255, 255, 255, 0.98);
-    backdrop-filter: blur(10px);
-  }
-
-  .nav-menu {
-    display: none;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    width: 100%;
-    background: var(--white);
-    padding: 20px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-  }
-
-  .nav-menu.active {
-    display: block;
-  }
-
-  .nav-list {
-    flex-direction: column;
-    gap: 16px;
-    align-items: flex-start;
-  }
-
-  .hamburger {
-    display: flex;
-  }
-
-  .hero {
-    padding-top: 100px;
-  }
-
-  .hero-content {
-    grid-template-columns: 1fr;
-    text-align: center;
-    gap: 40px;
-    align-items: center;
-  }
-
-  .hero-text {
-    padding-bottom: 0;
-  }
-
-  .hero-title {
-    font-size: 48px;
-  }
-
-  .hero-stats {
-    justify-content: center;
-  }
-
-  .hero-image {
-    order: -1;
-  }
-
-  .hero-image img {
-    transform: translateY(100px);
-    max-width: 280px;
-  }
-
-  .fragrance-options {
-    grid-template-columns: repeat(2, 1fr);
-  }
-  .included-items {
-    grid-template-columns: 1fr;
-  }
-
-  .stats-wrapper {
-    grid-template-columns: 1fr;
-  }
-  .footer-content {
-    grid-template-columns: 1fr;
-  }
-} */
 
 /* ==========================================
    RESPONSIVE MEDIA QUERIES
@@ -1501,8 +1419,12 @@ button {
     max-width: 100%;
     padding: 0 20px;
   }
+
+  .hero-content{
+    margin-bottom: 110px;
+  }
   
-  /* Header */
+    /* Header */
   .logo a {
     font-size: 24px;
   }
@@ -1516,6 +1438,7 @@ button {
     font-size: 14px;
   }
   
+
   /* Hero */
   .hero {
     padding-top: 100px;
@@ -1524,6 +1447,10 @@ button {
   .hero-title {
     font-size: 40px;
     margin-bottom: 32px;
+  }
+
+  .hero-text{
+    margin-top: 10px;
   }
   
   .hero-badge {
@@ -1539,8 +1466,7 @@ button {
   }
   
   .stat-number {
-    font-size: 40px;
-    
+    font-size: 40px;  
   }
   
   .stat-label {
@@ -1579,6 +1505,7 @@ button {
   .main-image img {
     max-width: 100%;
     height: auto;
+    
   }
   
   .gallery-arrow {
